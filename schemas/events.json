@@ -1,0 +1,7 @@
+[
+  {"name": "user_id", "type": "STRING", "mode": "REQUIRED", "description": "Pseudonymised user identifier"},
+  {"name": "event_type", "type": "STRING", "mode": "REQUIRED", "description": "Type of user event"},
+  {"name": "event_timestamp", "type": "TIMESTAMP", "mode": "REQUIRED", "description": "Original event timestamp"},
+  {"name": "ingestion_date", "type": "DATE", "mode": "REQUIRED", "description": "Date of ingestion used for partitioning"},
+  {"name": "metadata", "type": "STRING", "mode": "NULLABLE", "description": "JSON‑encoded metadata"}
+]
